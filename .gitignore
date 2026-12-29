@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Local Database & Exported Data (runtime generated)
+data/*.duckdb
+data/*.duckdb.wal
+data/exports/
+
+# Local MCP Config with Personal Paths
+plugin_bundle/mcp_config.json
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
+*.log

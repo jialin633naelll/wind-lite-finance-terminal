@@ -1,0 +1,19 @@
+[project]
+name = "cn-futures-terminal"
+version = "0.2.0"
+description = "本地开源金融终端（万得浅色风格：大宗商品期货 + A股股票与财务 + 行业指数 + 宏观EDB + DuckDB + 反重力全局MCP）"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "akshare>=1.15.0",
+    "duckdb>=1.1.0",
+    "fastapi>=0.115.0",
+    "mcp>=2.0.0",
+    "numpy>=1.26.0",
+    "openpyxl>=3.1.2",
+    "pandas>=2.2.0",
+    "scipy>=1.13.0",
+    "statsmodels>=0.14.2",
+    "uvicorn>=0.32.0",
+    "yfinance>=0.2.48",
+]

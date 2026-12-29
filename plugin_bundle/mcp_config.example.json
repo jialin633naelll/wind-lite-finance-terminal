@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "cn-futures-db": {
+      "command": "/path/to/wind-lite-finance-terminal/.venv/bin/python",
+      "args": [
+        "/path/to/wind-lite-finance-terminal/mcp_server.py"
+      ],
+      "env": {
+        "FINANCE_DB_PATH": "/path/to/wind-lite-finance-terminal/data/finance_terminal.duckdb",
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

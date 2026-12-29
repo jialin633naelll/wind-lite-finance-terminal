@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect x="12" y="12" width="104" height="104" rx="22" fill="#0F172A" stroke="#38BDF8" stroke-width="4"/>
+  <!-- Candlestick 1 (Bullish Red - CN Futures convention) -->
+  <line x1="36" y1="44" x2="36" y2="92" stroke="#EF4444" stroke-width="3" stroke-linecap="round"/>
+  <rect x="30" y="56" width="12" height="24" rx="2" fill="#EF4444"/>
+  <!-- Candlestick 2 (Bearish Green - CN Futures convention) -->
+  <line x1="58" y1="36" x2="58" y2="82" stroke="#10B981" stroke-width="3" stroke-linecap="round"/>
+  <rect x="52" y="46" width="12" height="22" rx="2" fill="#10B981"/>
+  <!-- Candlestick 3 (Bullish Red) -->
+  <line x1="80" y1="28" x2="80" y2="76" stroke="#EF4444" stroke-width="3" stroke-linecap="round"/>
+  <rect x="74" y="36" width="12" height="28" rx="2" fill="#EF4444"/>
+  <!-- Spread / Basis Trend Curve -->
+  <path d="M 26 90 Q 54 78 72 62 T 102 34" fill="none" stroke="#FBBF24" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="102" cy="34" r="5" fill="#FBBF24"/>
+</svg>
